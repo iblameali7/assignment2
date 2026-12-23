@@ -9,27 +9,12 @@ A backend REST API for managing portfolio profiles, built with Node.js and Expre
 
 ## Steps
 
-### 1. Initialize the project and install Express
-Ran `npm init -y` and `npm install express`.
-
-![Install](screenshots/install.png)
-
-### 2. Project structure
-The code is split into models, controllers, routes and middleware.
-
-![Structure](screenshots/structure.png)
-
-### 3. Create the Express server
-`app.js` enables `express.json()`, mounts the profile routes on `/api/profiles` and listens on port 3000.
-
-![Server](screenshots/server.png)
-
-### 4. MVC and modular routing
+### 1.MVC and modular routing
 - `models/profileModel.js` stores profiles in an in-memory array.
 - `controllers/profileController.js` handles requests and prepares responses.
 - `routes/profileRoutes.js` connects endpoints to controllers with `express.Router()`.
 
-### 5. Middleware and error handling
+### 2. Middleware and error handling
 `middleware/validateProfile.js` checks required fields before POST and PUT. `app.js` handles unknown routes (404) and has a centralized error handler (400 for broken JSON, 500 for unexpected errors).
 
 ## API Endpoints
